@@ -1,0 +1,4 @@
+(executable
+ (public_name text-stats)
+ (name main)
+ (libraries text_stats))
